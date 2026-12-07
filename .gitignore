@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Node (the frontend also has its own .gitignore)
+node_modules/
+dist/
+
+# Local environment and secrets
+.env
+.env.*
+.vercel/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
